@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Couleurs principales -->
+    <color name="night_blue">#FF1B2A5C</color>
+    <color name="sky_blue">#FF4FA3E0</color>
+    <color name="soft_purple">#FF8E7CC3</color>
+    <color name="purple_light">#FFE8E4F6</color>
+
+    <!-- Couleur secondaire -->
+    <color name="turquoise">#FF2BB6A8</color>
+
+    <!-- Fonds -->
+    <color name="background_app">#FFF7F7FB</color>
+    <color name="surface_gray">#FFEEF0F5</color>
+
+    <!-- Textes -->
+    <color name="text_primary">#FF1E2340</color>
+    <color name="text_secondary">#FF6B7280</color>
+
+    <!-- États -->
+    <color name="error_red">#FFD64545</color>
+    <!-- Priorités -->
+    <color name="priority_low">#FF2BB6A8</color>
+    <color name="priority_medium">#FF4FA3E0</color>
+    <color name="priority_high">#FFF2A23A</color>
+    <color name="priority_urgent">#FFD64545</color>
+</resources>

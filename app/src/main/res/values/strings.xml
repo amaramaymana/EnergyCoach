@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EnergyCoach</string>
+    <string name="splash_tagline">Vos tâches, au rythme de votre énergie</string>
+
+    <!-- Titres des écrans -->
+    <string name="title_dashboard">Accueil</string>
+    <string name="title_tasks">Tâches</string>
+    <string name="title_add_edit_task">Ajouter / modifier une tâche</string>
+    <string name="title_journal">Journal énergétique</string>
+    <string name="title_planning">Planning intelligent</string>
+    <string name="title_recommendations">Recommandations</string>
+    <string name="title_statistics">Statistiques</string>
+    <string name="title_profile">Profil</string>
+    <string name="title_settings">Paramètres</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_tasks">Tâches</string>
+    <string name="nav_journal">Journal</string>
+    <string name="nav_planning">Planning</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Connexion / inscription -->
+    <string name="login_title">Connexion</string>
+    <string name="login_subtitle">Content de vous revoir</string>
+    <string name="register_title">Inscription</string>
+    <string name="register_subtitle">Créez votre compte EnergyCoach</string>
+    <string name="hint_name">Nom complet</string>
+    <string name="hint_email">Adresse e-mail</string>
+    <string name="hint_password">Mot de passe</string>
+    <string name="hint_confirm_password">Confirmer le mot de passe</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="btn_register">S\'inscrire</string>
+    <string name="btn_go_register">Créer un compte</string>
+    <string name="btn_go_login">J\'ai déjà un compte</string>
+    <string name="msg_phase3">Cette fonction sera activée à la Phase 3.</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_welcome">Bonjour</string>
+    <string name="dashboard_energy">Énergie actuelle</string>
+    <string name="dashboard_fatigue">Fatigue actuelle</string>
+    <string name="dashboard_todo">Tâches à faire</string>
+    <string name="dashboard_done">Tâches terminées</string>
+    <string name="dashboard_next_task">Prochaine tâche recommandée</string>
+    <string name="dashboard_next_task_empty">Aucune recommandation pour le moment. Ajoutez des tâches et renseignez votre énergie.</string>
+    <string name="dashboard_progress">Progression quotidienne</string>
+    <string name="dashboard_summary">Résumé du planning</string>
+    <string name="dashboard_summary_empty">Aucun créneau planifié aujourd\'hui.</string>
+    <string name="value_placeholder">--</string>
+    <string name="progress_zero">0 %</string>
+    <string name="btn_view_statistics">Voir les statistiques</string>
+    <string name="btn_view_recommendations">Voir les recommandations</string>
+
+    <!-- Écrans provisoires -->
+    <string name="btn_add_task">Ajouter une tâche</string>
+    <string name="btn_open_settings">Paramètres</string>
+    <string name="placeholder_tasks">La liste des tâches sera développée en Phase 5.</string>
+    <string name="placeholder_add_edit_task">Le formulaire de tâche sera développé en Phase 5.</string>
+    <string name="placeholder_journal">Le journal énergétique sera développé en Phase 6.</string>
+    <string name="placeholder_planning">Le planning intelligent sera développé en Phase 7.</string>
+    <string name="placeholder_recommendations">Les recommandations expliquées seront développées en Phase 8.</string>
+    <string name="placeholder_statistics">Les graphiques seront développés en Phase 9.</string>
+    <string name="placeholder_profile">Le profil utilisateur sera développé en Phase 3.</string>
+    <string name="placeholder_settings">Les paramètres seront développés plus tard.</string>
+    <!-- Phase 3 : erreurs et messages -->
+    <string name="error_email_invalid">Adresse e-mail invalide.</string>
+    <string name="error_password_empty">Veuillez saisir votre mot de passe.</string>
+    <string name="error_name_invalid">Le nom doit contenir au moins 2 caractères.</string>
+    <string name="error_password_weak">8 caractères minimum, avec au moins une lettre et un chiffre.</string>
+    <string name="error_password_mismatch">Les mots de passe ne correspondent pas.</string>
+    <string name="error_invalid_credentials">E-mail ou mot de passe incorrect.</string>
+    <string name="error_email_taken">Un compte existe déjà avec cet e-mail.</string>
+    <string name="error_generic">Une erreur est survenue. Veuillez réessayer.</string>
+    <string name="error_user_not_found">Utilisateur introuvable.</string>
+    <string name="msg_register_success">Compte créé avec succès.</string>
+    <string name="msg_profile_updated">Profil mis à jour.</string>
+
+    <!-- Phase 3 : profil -->
+    <string name="profile_info_title">Informations personnelles</string>
+    <string name="profile_member_since">Membre depuis le %1$s</string>
+    <string name="btn_save">Enregistrer</string>
+    <string name="btn_logout">Se déconnecter</string>
+    <string name="dashboard_welcome_name">Bonjour, %1$s</string>
+    <!-- Phase 5 : libellés -->
+    <string name="priority_low">Basse</string>
+    <string name="priority_medium">Moyenne</string>
+    <string name="priority_high">Haute</string>
+    <string name="priority_urgent">Urgente</string>
+    <string name="difficulty_easy">Facile</string>
+    <string name="difficulty_medium">Moyenne</string>
+    <string name="difficulty_hard">Difficile</string>
+    <string name="status_todo">À faire</string>
+    <string name="status_in_progress">En cours</string>
+    <string name="status_done">Terminée</string>
+    <string name="status_cancelled">Annulée</string>
+    <string name="filter_all_m">Tous</string>
+    <string name="filter_all_f">Toutes</string>
+
+    <!-- Phase 5 : liste -->
+    <string name="hint_search_tasks">Rechercher une tâche</string>
+    <string name="tasks_empty">Aucune tâche à afficher.</string>
+    <string name="tasks_empty_hint">Appuyez sur + pour en ajouter une, ou modifiez vos filtres.</string>
+    <string name="task_meta">Priorité %1$s · %2$s · %3$s</string>
+    <string name="task_deadline">Échéance : %1$s</string>
+    <string name="task_no_deadline">Sans échéance</string>
+    <string name="task_overdue"> · En retard</string>
+    <string name="progress_format">%1$d %%</string>
+
+    <!-- Phase 5 : formulaire -->
+    <string name="form_title_new">Nouvelle tâche</string>
+    <string name="form_title_edit">Modifier la tâche</string>
+    <string name="hint_task_title">Titre</string>
+    <string name="hint_task_description">Description (facultatif)</string>
+    <string name="hint_task_duration">Durée estimée (minutes)</string>
+    <string name="label_difficulty">Difficulté</string>
+    <string name="label_priority">Priorité</string>
+    <string name="label_status">Statut</string>
+    <string name="label_deadline">Date limite</string>
+    <string name="label_preferred_time">Heure de disponibilité souhaitée</string>
+    <string name="btn_pick_date">Choisir une date</string>
+    <string name="btn_pick_time">Choisir une heure</string>
+    <string name="btn_clear">Effacer</string>
+    <string name="value_none">Aucune</string>
+    <string name="error_title_required">Le titre est obligatoire.</string>
+    <string name="error_duration_invalid">Durée invalide (de 5 à 1440 minutes).</string>
+    <string name="msg_task_saved">Tâche enregistrée.</string>
+    <string name="msg_task_deleted">Tâche supprimée.</string>
+    <string name="msg_task_not_found">Tâche introuvable.</string>
+
+    <!-- Phase 5 : détails -->
+    <string name="label_description">Description</string>
+    <string name="label_duration">Durée estimée</string>
+    <string name="description_none">Aucune description.</string>
+    <string name="btn_mark_done">Marquer comme terminée</string>
+    <string name="btn_reopen">Rouvrir la tâche</string>
+    <string name="btn_change_status">Changer le statut</string>
+    <string name="btn_edit">Modifier</string>
+    <string name="btn_delete">Supprimer</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="dialog_delete_title">Supprimer cette tâche ?</string>
+    <string name="dialog_delete_message">Cette action est définitive. Les créneaux et recommandations liés seront aussi supprimés.</string>
+    <string name="dialog_status_title">Changer le statut</string>
+    <string name="title_task_detail">Détails de la tâche</string>
+    <!-- Phase 6 : journal énergétique -->
+    <string name="title_log_form">Saisie énergétique</string>
+    <string name="journal_empty">Aucune saisie pour le moment.</string>
+    <string name="journal_empty_hint">Appuyez sur + pour renseigner votre énergie du jour.</string>
+    <string name="btn_add_log">Nouvelle saisie</string>
+    <string name="log_form_title_new">Nouvelle saisie</string>
+    <string name="log_form_title_edit">Modifier la saisie</string>
+    <string name="label_energy">Niveau d\'énergie</string>
+    <string name="label_fatigue">Niveau de fatigue</string>
+    <string name="label_sleep_duration">Durée de sommeil</string>
+    <string name="label_sleep_quality">Qualité du sommeil</string>
+    <string name="label_log_datetime">Date et heure de saisie</string>
+    <string name="btn_change_date">Changer la date</string>
+    <string name="btn_change_time">Changer l\'heure</string>
+    <string name="level_format">%1$d/5</string>
+    <string name="log_energy">Énergie : %1$d/5</string>
+    <string name="log_fatigue">Fatigue : %1$d/5</string>
+    <string name="log_sleep">Sommeil : %1$s · qualité %2$d/5</string>
+    <string name="error_log_future">La date et l\'heure ne peuvent pas être dans le futur.</string>
+    <string name="msg_log_saved">Saisie enregistrée.</string>
+    <string name="msg_log_deleted">Saisie supprimée.</string>
+    <string name="msg_log_not_found">Saisie introuvable.</string>
+    <string name="dialog_delete_log_title">Supprimer cette saisie ?</string>
+    <string name="dialog_delete_log_message">Cette action est définitive.</string>
+    <!-- Phase 7 : planning intelligent -->
+    <string name="planning_intro">Appuyez sur « Générer le planning » pour obtenir des propositions adaptées à votre énergie, à vos priorités et à vos échéances.</string>
+    <string name="btn_generate_planning">Générer le planning</string>
+    <string name="planning_day">Planning du %1$s</string>
+    <string name="planning_placed_count">Tâches proposées : %1$d</string>
+    <string name="planning_energy_used">Énergie déclarée : %1$d/5 · fatigue : %2$d/5</string>
+    <string name="planning_no_journal">Aucune saisie énergétique : le planning repose uniquement sur les priorités et les échéances. Renseignez votre journal pour l\'affiner.</string>
+    <string name="planning_stale_journal">Votre dernière saisie date de plus de 12 h : elle n\'a pas été utilisée. Mettez votre journal à jour pour un planning plus précis.</string>
+    <string name="planning_no_tasks">Aucune tâche à planifier. Ajoutez des tâches dans l\'onglet Tâches.</string>
+    <string name="planning_unplaced_title">Tâches non planifiées :</string>
+    <string name="planning_unplaced_item">• %1$s : %2$s</string>
+    <string name="planning_reason_low_energy">reportée, énergie déclarée insuffisante pour cette difficulté</string>
+    <string name="planning_reason_too_long">durée supérieure à la plage de planning (08h00 à 20h00)</string>
+    <string name="planning_reason_no_room">aucun créneau libre ce jour-là</string>
+    <string name="planning_reason_no_room_deadline">aucun créneau libre avant l\'échéance</string>
+    <string name="planning_proposals_title">Propositions en attente</string>
+    <string name="planning_proposals_empty">Aucune proposition pour le moment.</string>
+    <string name="planning_disclaimer">Outil d\'aide à l\'organisation : EnergyCoach ne mesure pas médicalement la fatigue.</string>
+    <!-- Phase 8 : recommandations -->
+    <string name="reco_header">Acceptez, modifiez ou refusez chaque proposition. Elles reposent sur votre énergie déclarée, vos priorités et vos échéances.</string>
+    <string name="reco_empty">Aucune proposition en attente.</string>
+    <string name="reco_empty_hint">Générez un planning dans l\'onglet Planning pour obtenir des recommandations.</string>
+    <string name="reco_energy_used">Niveau d\'énergie pris en compte : %1$d/5</string>
+    <string name="reco_energy_none">Niveau d\'énergie pris en compte : aucune saisie récente</string>
+    <string name="reco_justification">Justification</string>
+    <string name="btn_accept">Accepter</string>
+    <string name="btn_modify">Modifier l\'heure</string>
+    <string name="btn_refuse">Refuser</string>
+    <string name="reco_modify_title">Nouvelle heure de début</string>
+    <string name="reco_accepted">Créneau ajouté à votre planning.</string>
+    <string name="reco_refused">Proposition refusée.</string>
+    <string name="reco_modified">Créneau modifié.</string>
+    <string name="reco_error_conflict">Ce créneau chevauche une autre tâche planifiée ou proposée.</string>
+    <string name="reco_error_invalid">Cette proposition n\'est plus disponible.</string>
+    <string name="reco_error_past">Cette heure est déjà passée.</string>
+    <string name="reco_error_out_of_day">Le créneau dépasserait minuit.</string>
+    <string name="btn_review_proposals">Traiter les propositions</string>
+    <string name="dashboard_next_task_format">%1$s\n%2$s\n\n%3$s</string>
+    <string name="dashboard_summary_line">%1$s – %2$s · %3$s</string>
+    <!-- Phase 9 : statistiques -->
+    <string name="stats_period_days">7 jours</string>
+    <string name="stats_period_weeks">4 semaines</string>
+    <string name="stats_summary">Saisies énergétiques : %1$d · Tâches terminées : %2$d</string>
+    <string name="stats_sleep_title">Durée moyenne du sommeil</string>
+    <string name="stats_sleep_value">%1$s (sur %2$d saisies)</string>
+    <string name="stats_sleep_none">Aucune saisie sur la période.</string>
+    <string name="stats_chart_energy">Énergie et fatigue</string>
+    <string name="stats_chart_completed">Tâches terminées</string>
+    <string name="stats_chart_rate">Taux de réalisation</string>
+    <string name="stats_chart_priority">Répartition par priorité</string>
+    <string name="stats_rate_note">Taux = tâches terminées ÷ (terminées + tâches non faites dont l\'échéance tombe sur la période). Une période sans donnée n\'a pas de barre.</string>
+    <string name="stats_legend_energy">Énergie</string>
+    <string name="stats_legend_fatigue">Fatigue</string>
+    <string name="stats_legend_tasks">Tâches terminées</string>
+    <string name="stats_legend_rate">Taux de réalisation</string>
+    <string name="stats_priority_center">%1$d tâches</string>
+    <string name="stats_no_data">Pas encore de données</string>
+    <!-- Phase 10 : notifications -->
+    <string name="notif_channel_tasks">Rappels de tâches</string>
+    <string name="notif_channel_tasks_desc">Rappel juste avant le début d\'un créneau planifié</string>
+    <string name="notif_channel_deadlines">Alertes d\'échéance</string>
+    <string name="notif_channel_deadlines_desc">Alerte avant la date limite d\'une tâche</string>
+    <string name="notif_channel_energy">Rappels de saisie d\'énergie</string>
+    <string name="notif_channel_energy_desc">Rappel de renseigner votre énergie du jour</string>
+    <string name="notif_channel_planning">Planning</string>
+    <string name="notif_channel_planning_desc">Résumé du jour et propositions en attente</string>
+
+    <string name="notif_task_title">Tâche à venir</string>
+    <string name="notif_task_text">« %1$s » commence à %2$s.</string>
+    <string name="notif_deadline_title">Échéance proche</string>
+    <string name="notif_deadline_text">« %1$s » arrive à échéance le %2$s.</string>
+    <string name="notif_energy_title">Votre énergie du jour</string>
+    <string name="notif_energy_text">Prenez quelques secondes pour renseigner votre niveau d\'énergie et de fatigue.</string>
+    <string name="notif_plan_title">Votre planning du jour</string>
+    <string name="notif_plan_text">Tâches planifiées à venir aujourd\'hui : %1$d. La première commence à %2$s.</string>
+    <string name="notif_proposals_title">Propositions en attente</string>
+    <string name="notif_proposals_text">Propositions en attente de votre décision : %1$d.</string>
+    <string name="notif_test_title">Notification de test</string>
+    <string name="notif_test_text">Les notifications EnergyCoach fonctionnent.</string>
+
+    <string name="notif_permission_title">Activer les notifications ?</string>
+    <string name="notif_permission_message">EnergyCoach peut vous rappeler vos tâches, vos échéances et la saisie de votre énergie. Vous pourrez modifier ce choix à tout moment dans Paramètres.</string>
+    <string name="notif_permission_allow">Autoriser</string>
+    <string name="notif_permission_later">Plus tard</string>
+
+    <string name="settings_notifications_title">Notifications</string>
+    <string name="notif_status_on">Notifications autorisées sur cet appareil.</string>
+    <string name="notif_status_off">Notifications désactivées pour EnergyCoach.</string>
+    <string name="btn_enable_notifications">Autoriser les notifications</string>
+    <string name="settings_types_title">Types de notifications</string>
+    <string name="settings_task_reminders">Rappels de tâches planifiées</string>
+    <string name="settings_task_reminders_desc">Environ 15 minutes avant le début du créneau.</string>
+    <string name="settings_deadline_alerts">Alertes avant une échéance</string>
+    <string name="settings_deadline_alerts_desc">Dans les 24 heures précédant la date limite.</string>
+    <string name="settings_energy_reminder">Rappel de saisie d\'énergie</string>
+    <string name="settings_energy_reminder_desc">Si aucune saisie n\'existe aujourd\'hui.</string>
+    <string name="settings_energy_time">Heure du rappel : %1$s</string>
+    <string name="settings_planning_notifs">Notifications du planning</string>
+    <string name="settings_planning_notifs_desc">Résumé du jour et propositions en attente.</string>
+    <string name="settings_quiet_hours">Aucune notification entre 22h00 et 07h00.</string>
+    <string name="settings_test_title">Tester</string>
+    <string name="btn_test_notification">Envoyer une notification de test</string>
+    <string name="btn_check_now">Vérifier les rappels maintenant</string>
+    <string name="msg_notif_blocked">Les notifications sont désactivées : autorisez-les d\'abord.</string>
+    <string name="msg_check_started">Vérification lancée.</string>
+    <string name="msg_open_settings">Autorisez les notifications dans les paramètres du système.</string>
+    <!-- Phase 11 : estimation ML -->
+    <string name="ml_title">Estimation d\'énergie (expérimental)</string>
+    <string name="ml_intro">Un modèle statistique (forêt aléatoire) estime votre énergie à partir de votre historique. C\'est une aide à l\'organisation, pas une mesure médicale. Le planning ne dépend pas de cette estimation.</string>
+    <string name="btn_ml_estimate">Estimer mon énergie</string>
+    <string name="ml_privacy">Vos saisies sont envoyées au serveur uniquement lorsque vous appuyez sur ce bouton, et ne sont pas conservées.</string>
+    <string name="ml_loading">Estimation en cours…</string>
+    <string name="ml_result">Énergie estimée : %1$s/5 (écart moyen constaté sur votre historique : ±%2$s, %3$d saisies utilisées).</string>
+    <string name="ml_unreliable">Estimation peu fiable : ce modèle ne fait pas mieux qu\'une simple moyenne de vos saisies. Continuez à renseigner votre journal.</string>
+    <string name="ml_insufficient">Historique insuffisant : %1$d saisies sur %2$d nécessaires. Le planning à règles reste utilisé.</string>
+    <string name="ml_unreachable">Serveur d\'estimation injoignable. Le planning à règles continue de fonctionner normalement.</string>
+    <string name="ml_error">Estimation indisponible pour le moment. Le planning à règles continue de fonctionner normalement.</string>
+</resources>
