@@ -13,11 +13,6 @@
 
 ---
 
-<p align="center">
-  <strong>EnergyCoach — Work Smarter, Respect Your Energy. ⚡</strong><br>
-  <em>Organize your tasks. Understand your energy. Improve your productivity.</em>
-</p>
----
 
 ## 1. Présentation générale du projet
 
@@ -398,3 +393,9 @@ Il constitue également une base pour l'intégration future de mécanismes de re
 
 ---
 
+
+<p align="center">
+  <strong>EnergyCoach — Work Smarter, Respect Your Energy. ⚡</strong><br>
+  <em>Organize your tasks. Understand your energy. Improve your productivity.</em>
+</p>
+---
