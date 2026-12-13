@@ -40,7 +40,6 @@ public class AuthViewModel extends AndroidViewModel {
         return currentUser;
     }
 
-    /** À appeler après avoir traité le résultat, pour ne pas le rejouer à la rotation. */
     public void clearAuthResult() {
         authResult.setValue(null);
     }
@@ -80,8 +79,6 @@ public class AuthViewModel extends AndroidViewModel {
             }
         });
     }
-
-    /** Charge l'utilisateur connecté (une seule fois par ViewModel). */
     public void loadCurrentUser() {
         if (currentUser.getValue() != null) {
             return;
@@ -100,7 +97,6 @@ public class AuthViewModel extends AndroidViewModel {
 
             @Override
             public void onError(String message) {
-                // Pas de plantage : l'écran reste simplement sans données
             }
         });
     }

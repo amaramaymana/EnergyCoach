@@ -31,8 +31,6 @@ public class Recommendation {
     private String explanation = "";
 
     private int accepted = PENDING;
-
-    /** Énergie (1 à 5) prise en compte, 0 si aucun journal. */
     private int energyLevelUsed;
 
     private long createdAt;

@@ -34,12 +34,10 @@ public class TaskViewModel extends AndroidViewModel {
         allTasks = repository.observeAll(userId);
     }
 
-    /** Tâches correspondant aux filtres et à la recherche. */
     public LiveData<List<Task>> getTasks() {
         return tasks;
     }
 
-    /** Toutes les tâches de l'utilisateur (Dashboard). */
     public LiveData<List<Task>> getAllTasks() {
         return allTasks;
     }
@@ -88,7 +86,6 @@ public class TaskViewModel extends AndroidViewModel {
         repository.delete(task, callback);
     }
 
-    /** Callback facultatif : l'écran se met à jour tout seul via LiveData. */
     public void setStatus(long taskId, int status, RepositoryCallback<Boolean> callback) {
         repository.updateStatus(taskId, status, callback);
     }

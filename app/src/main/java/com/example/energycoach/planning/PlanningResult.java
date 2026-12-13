@@ -2,7 +2,6 @@ package com.example.energycoach.planning;
 
 import java.util.List;
 
-/** Résultat complet d'une génération de planning. */
 public class PlanningResult {
 
     private final long dayStart;
@@ -18,7 +17,6 @@ public class PlanningResult {
         this.unplaced = unplaced;
     }
 
-    /** Minuit du jour planifié. */
     public long getDayStart() {
         return dayStart;
     }
@@ -27,7 +25,6 @@ public class PlanningResult {
         return state;
     }
 
-    /** Tâches placées, dans l'ordre chronologique. */
     public List<PlannedSlot> getPlaced() {
         return placed;
     }

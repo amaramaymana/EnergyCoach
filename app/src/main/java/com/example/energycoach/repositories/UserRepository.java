@@ -67,8 +67,6 @@ public class UserRepository {
             }
         });
     }
-
-    /** Retourne l'utilisateur, ou null dans onSuccess s'il n'existe plus. */
     public void getUserById(long id, RepositoryCallback<User> callback) {
         AppDatabase.databaseExecutor.execute(() -> {
             try {

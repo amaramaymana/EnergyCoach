@@ -47,7 +47,6 @@ public class PlanningFragment extends Fragment {
 
         viewModel = new ViewModelProvider(this).get(PlanningViewModel.class);
 
-        // ----- Propositions en attente -----
         ProposalAdapter adapter = new ProposalAdapter();
         binding.recyclerProposals.setLayoutManager(new LinearLayoutManager(requireContext()));
         binding.recyclerProposals.setAdapter(adapter);
@@ -58,7 +57,6 @@ public class PlanningFragment extends Fragment {
             binding.textProposalsEmpty.setVisibility(empty ? View.VISIBLE : View.GONE);
         });
 
-        // ----- Génération du planning -----
         viewModel.getLastResult().observe(getViewLifecycleOwner(), this::showResult);
 
         viewModel.getLoading().observe(getViewLifecycleOwner(), loading ->
@@ -77,7 +75,6 @@ public class PlanningFragment extends Fragment {
                 NavHostFragment.findNavController(PlanningFragment.this)
                         .navigate(R.id.action_planning_to_recommendations));
 
-        // ----- Estimation d'énergie (machine learning) -----
         MlViewModel mlViewModel = new ViewModelProvider(this).get(MlViewModel.class);
         mlViewModel.getResult().observe(getViewLifecycleOwner(), this::showMlResult);
         mlViewModel.getLoading().observe(getViewLifecycleOwner(), loading -> {

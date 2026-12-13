@@ -6,8 +6,6 @@ import androidx.core.content.ContextCompat;
 
 import com.example.energycoach.R;
 import com.example.energycoach.entities.Task;
-
-/** Convertit les valeurs numériques d'une tâche en textes et couleurs. */
 public final class TaskLabels {
 
     private TaskLabels() {
@@ -62,8 +60,6 @@ public final class TaskLabels {
                 return ContextCompat.getColor(context, R.color.priority_medium);
         }
     }
-
-    /** Tâche non terminée et non annulée. */
     public static boolean isPending(Task task) {
         return task.getStatus() == Task.STATUS_TODO
                 || task.getStatus() == Task.STATUS_IN_PROGRESS;

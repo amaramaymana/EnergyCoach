@@ -3,9 +3,6 @@ package com.example.energycoach.utils;
 import android.content.Context;
 import android.content.SharedPreferences;
 
-/**
- * Mémorise l'utilisateur connecté (seulement son identifiant, jamais le mot de passe).
- */
 public class SessionManager {
 
     private static final String PREFS_NAME = "energycoach_session";

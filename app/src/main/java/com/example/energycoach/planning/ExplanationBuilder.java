@@ -3,7 +3,6 @@ package com.example.energycoach.planning;
 import com.example.energycoach.entities.Task;
 import com.example.energycoach.utils.DateHelper;
 
-/** Construit le texte qui justifie chaque recommandation. */
 public final class ExplanationBuilder {
 
     private ExplanationBuilder() {

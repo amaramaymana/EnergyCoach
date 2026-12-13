@@ -11,10 +11,6 @@ public final class UiUtils {
     private UiUtils() {
     }
 
-    /**
-     * Ajoute un padding égal aux barres système (statut et navigation).
-     * Utile sur les appareils Android 15+ où l'affichage bord à bord est imposé.
-     */
     public static void applySystemBarsPadding(View view) {
         ViewCompat.setOnApplyWindowInsetsListener(view, (v, insets) -> {
             Insets bars = insets.getInsets(WindowInsetsCompat.Type.systemBars());

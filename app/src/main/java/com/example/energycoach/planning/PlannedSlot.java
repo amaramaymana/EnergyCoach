@@ -2,7 +2,6 @@ package com.example.energycoach.planning;
 
 import com.example.energycoach.entities.Task;
 
-/** Une tâche placée sur un créneau, avec sa justification. */
 public class PlannedSlot {
 
     private final Task task;

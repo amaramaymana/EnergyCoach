@@ -17,16 +17,11 @@ import java.util.List;
 
 public class RecommendationRepository extends BaseRepository {
 
-    /** Résultat d'une action sur une recommandation. */
     public enum Outcome {
         OK,
-        /** Chevauchement avec un créneau accepté ou une autre proposition. */
         CONFLICT,
-        /** Proposition introuvable, déjà traitée, ou tâche plus disponible. */
         INVALID,
-        /** Nouvelle heure déjà passée. */
         PAST,
-        /** Le créneau dépasserait minuit. */
         OUT_OF_DAY
     }
 
@@ -81,9 +76,6 @@ public class RecommendationRepository extends BaseRepository {
         });
     }
 
-    // ----- Actions de l'utilisateur -----
-
-    /** Accepte la proposition : crée le créneau et marque la recommandation comme acceptée. */
     public void accept(long userId, long recommendationId, RepositoryCallback<Outcome> callback) {
         runAsync(() -> {
             try {
@@ -115,7 +107,6 @@ public class RecommendationRepository extends BaseRepository {
         });
     }
 
-    /** Refuse la proposition. */
     public void refuse(long userId, long recommendationId, RepositoryCallback<Outcome> callback) {
         runAsync(() -> {
             try {
@@ -135,10 +126,6 @@ public class RecommendationRepository extends BaseRepository {
         });
     }
 
-    /**
-     * Déplace la proposition à une nouvelle heure de début (minutes depuis minuit),
-     * le même jour et avec la même durée.
-     */
     public void reschedule(long userId, long recommendationId, int newStartMinutes, long now,
                            RepositoryCallback<Outcome> callback) {
         runAsync(() -> {
@@ -189,8 +176,6 @@ public class RecommendationRepository extends BaseRepository {
             }
         });
     }
-
-    /** Vrai si la recommandation existe, est en attente, appartient à l'utilisateur et sa tâche est active. */
     private boolean isActionable(Recommendation rec, long userId) {
         if (rec == null || rec.getAccepted() != Recommendation.PENDING) {
             return false;

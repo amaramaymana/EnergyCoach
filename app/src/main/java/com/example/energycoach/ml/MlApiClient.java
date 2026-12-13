@@ -19,21 +19,14 @@ import java.nio.charset.StandardCharsets;
 import java.util.Calendar;
 import java.util.List;
 
-/**
- * Client HTTP de l'API d'estimation. Appel BLOQUANT : à utiliser hors du thread principal.
- * Ne lève jamais d'exception : toute panne devient un MlResult.
- */
 public final class MlApiClient {
 
     private static final String TAG = "MlApiClient";
 
     private MlApiClient() {
     }
-
-    /** @param logs saisies de l'utilisateur, de la plus ancienne à la plus récente */
     public static MlResult estimate(List<EnergyLog> logs, long targetTime) {
         int total = logs == null ? 0 : logs.size();
-        // Historique trop court : on ne contacte même pas le serveur, rien ne quitte l'appareil
         if (total < MlConfig.MIN_LOGS) {
             return MlResult.insufficient(MlConfig.MIN_LOGS, total);
         }
@@ -135,11 +128,9 @@ public final class MlApiClient {
         return calendar.get(Calendar.HOUR_OF_DAY);
     }
 
-    /** 0 = lundi ... 6 = dimanche (convention du serveur). */
     private static int dayOfWeekOf(long time) {
         Calendar calendar = Calendar.getInstance();
         calendar.setTimeInMillis(time);
-        // Calendar : dimanche = 1, lundi = 2 ...
         return (calendar.get(Calendar.DAY_OF_WEEK) + 5) % 7;
     }
 }

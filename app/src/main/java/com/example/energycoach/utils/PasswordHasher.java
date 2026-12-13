@@ -9,10 +9,7 @@ import java.security.SecureRandom;
 import javax.crypto.SecretKeyFactory;
 import javax.crypto.spec.PBEKeySpec;
 
-/**
- * Hachage des mots de passe avec PBKDF2 et un sel aléatoire.
- * Format stocké : algorithme$itérations$sel$hash (sel et hash en Base64).
- */
+
 public final class PasswordHasher {
 
     private static final String ALG_SHA256 = "PBKDF2WithHmacSHA256";

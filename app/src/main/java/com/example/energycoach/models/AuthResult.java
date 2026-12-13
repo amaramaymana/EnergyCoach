@@ -2,9 +2,7 @@ package com.example.energycoach.models;
 
 import com.example.energycoach.entities.User;
 
-/**
- * Résultat d'une opération d'authentification ou de modification de profil.
- */
+
 public class AuthResult {
 
     private final boolean success;

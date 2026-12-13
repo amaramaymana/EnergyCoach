@@ -27,18 +27,12 @@ public class EnergyLogViewModel extends AndroidViewModel {
         logs = repository.observeAll(userId);
         latest = repository.observeLatest(userId);
     }
-
-    /** Historique complet, du plus récent au plus ancien. */
     public LiveData<List<EnergyLog>> getLogs() {
         return logs;
     }
-
-    /** Dernière saisie (null s'il n'y en a aucune). */
     public LiveData<EnergyLog> getLatest() {
         return latest;
     }
-
-    /** Charge une saisie. Retourne null si elle n'existe pas ou n'appartient pas à l'utilisateur. */
     public void loadLog(long logId, RepositoryCallback<EnergyLog> callback) {
         repository.findById(logId, new RepositoryCallback<EnergyLog>() {
             @Override

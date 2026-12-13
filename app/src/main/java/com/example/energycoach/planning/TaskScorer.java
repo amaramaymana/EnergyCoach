@@ -3,7 +3,6 @@ package com.example.energycoach.planning;
 import com.example.energycoach.entities.Task;
 import com.example.energycoach.utils.DateHelper;
 
-/** Calcul du score d'une tâche et détection des tâches critiques. */
 public final class TaskScorer {
 
     private static final double MS_PER_DAY = 86_400_000.0;
@@ -11,7 +10,6 @@ public final class TaskScorer {
     private TaskScorer() {
     }
 
-    /** Énergie nécessaire pour une difficulté donnée. */
     public static double requiredEnergy(int difficulty) {
         if (difficulty == Task.DIFFICULTY_EASY) {
             return 1.0;
@@ -21,10 +19,6 @@ public final class TaskScorer {
         return 3.0;
     }
 
-    /**
-     * Nombre de jours entre le jour planifié et l'échéance (négatif = dépassée).
-     * Integer.MAX_VALUE si la tâche n'a pas d'échéance.
-     */
     public static int daysUntilDeadline(Task task, long dayStart) {
         if (task.getDeadline() <= 0) {
             return Integer.MAX_VALUE;
@@ -33,7 +27,6 @@ public final class TaskScorer {
         return (int) Math.round((deadlineDay - dayStart) / MS_PER_DAY);
     }
 
-    /** Tâche à placer même si l'énergie est faible : urgente, ou échéance dépassée / le jour même. */
     public static boolean isCritical(Task task, long dayStart) {
         if (task.getPriority() == Task.PRIORITY_URGENT) {
             return true;
@@ -69,7 +62,6 @@ public final class TaskScorer {
         return 0;
     }
 
-    /** Adéquation entre l'énergie et la difficulté, de 0 à 1 (0,5 sans données : neutre). */
     static double energyFit(Task task, EnergyState state) {
         if (!state.hasData()) {
             return 0.5;
@@ -85,7 +77,6 @@ public final class TaskScorer {
         double score = priorityPoints(task.getPriority())
                 + deadlinePoints(task, dayStart)
                 + 30.0 * energyFit(task, state);
-        // Énergie élevée : on profite d'elle pour les tâches difficiles
         if (state.hasData() && state.getEffective() >= 4.0
                 && task.getDifficulty() == Task.DIFFICULTY_HARD) {
             score += 10;

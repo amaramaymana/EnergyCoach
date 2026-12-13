@@ -2,15 +2,11 @@ package com.example.energycoach.planning;
 
 import com.example.energycoach.entities.EnergyLog;
 
-/** Situation énergétique déclarée par l'utilisateur au moment de la planification. */
 public class EnergyState {
 
     public enum Status {
-        /** Saisie récente : valeurs utilisées. */
         OK,
-        /** Aucune saisie. */
         NONE,
-        /** Dernière saisie trop ancienne : ignorée. */
         STALE
     }
 
@@ -45,22 +41,18 @@ public class EnergyState {
         return status;
     }
 
-    /** Vrai si une saisie récente est utilisable. */
     public boolean hasData() {
         return status == Status.OK;
     }
 
-    /** Énergie déclarée (1 à 5), 0 si aucune saisie. */
     public int getEnergy() {
         return energy;
     }
 
-    /** Fatigue déclarée (1 à 5), 0 si aucune saisie. */
     public int getFatigue() {
         return fatigue;
     }
 
-    /** Énergie corrigée par la fatigue, de 1 à 5 (3 si pas de données). */
     public double getEffective() {
         return effective;
     }

@@ -31,13 +31,10 @@ public class PlanningViewModel extends AndroidViewModel {
         userId = new SessionManager(application).getUserId();
         proposals = new RecommendationRepository(application).observePending(userId);
     }
-
-    /** Propositions en attente (lecture seule dans cette phase). */
     public LiveData<List<RecommendationWithTask>> getProposals() {
         return proposals;
     }
 
-    /** Résultat de la dernière génération (null avant la première). */
     public LiveData<PlanningResult> getLastResult() {
         return lastResult;
     }

@@ -16,8 +16,6 @@ public final class ReminderScheduler {
 
     private ReminderScheduler() {
     }
-
-    /** Planifie la vérification périodique (15 min, minimum imposé par Android). Sans doublon. */
     public static void schedule(Context context) {
         PeriodicWorkRequest request =
                 new PeriodicWorkRequest.Builder(ReminderWorker.class, 15, TimeUnit.MINUTES).build();
@@ -25,7 +23,6 @@ public final class ReminderScheduler {
                 .enqueueUniquePeriodicWork(UNIQUE_NAME, ExistingPeriodicWorkPolicy.KEEP, request);
     }
 
-    /** Lance une vérification immédiate (test) : ignore les heures calmes et la mémoire anti-doublon. */
     public static void checkNow(Context context) {
         OneTimeWorkRequest request = new OneTimeWorkRequest.Builder(ReminderWorker.class)
                 .setInputData(new Data.Builder()

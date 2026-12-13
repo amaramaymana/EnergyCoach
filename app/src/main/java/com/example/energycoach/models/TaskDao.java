@@ -30,15 +30,10 @@ public interface TaskDao {
     @Query("SELECT * FROM tasks WHERE id = :id LIMIT 1")
     LiveData<Task> observeById(long id);
 
-    /** Toutes les tâches de l'utilisateur : échéance la plus proche d'abord, sans échéance en dernier. */
     @Query("SELECT * FROM tasks WHERE userId = :userId "
             + "ORDER BY deadline = 0, deadline ASC, priority DESC")
     LiveData<List<Task>> observeAll(long userId);
 
-    /**
-     * Liste filtrée. status = -1 : tous les statuts. priority = 0 : toutes les priorités.
-     * query = "" : pas de recherche (sinon recherche dans le titre et la description).
-     */
     @Query("SELECT * FROM tasks WHERE userId = :userId "
             + "AND (:status = -1 OR status = :status) "
             + "AND (:priority = 0 OR priority = :priority) "
@@ -46,7 +41,6 @@ public interface TaskDao {
             + "ORDER BY deadline = 0, deadline ASC, priority DESC")
     LiveData<List<Task>> observeFiltered(long userId, String query, int status, int priority);
 
-    /** Tâches « à faire » ou « en cours » : celles que le planning doit placer. */
     @Query("SELECT * FROM tasks WHERE userId = :userId AND status IN (0, 1) "
             + "ORDER BY priority DESC, deadline = 0, deadline ASC")
     List<Task> findPending(long userId);

@@ -25,7 +25,6 @@ public class PlanningRepository extends BaseRepository {
         super(application);
     }
 
-    /** Génère le planning et enregistre les propositions (en attente). */
     public void generate(long userId, long now, RepositoryCallback<PlanningResult> callback) {
         runAsync(() -> {
             try {

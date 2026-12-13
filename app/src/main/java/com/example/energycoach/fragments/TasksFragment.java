@@ -60,7 +60,6 @@ public class TasksFragment extends Fragment {
         binding.recyclerTasks.setLayoutManager(new LinearLayoutManager(requireContext()));
         binding.recyclerTasks.setAdapter(adapter);
 
-        // Restaure l'état des filtres (retour depuis un autre écran, rotation)
         applyFilterToViews(viewModel.getFilter());
 
         viewModel.getTasks().observe(getViewLifecycleOwner(), tasks -> {
@@ -104,8 +103,6 @@ public class TasksFragment extends Fragment {
         binding.chipGroupStatus.check(chipFromStatus(filter.getStatus()));
         binding.chipGroupPriority.check(chipFromPriority(filter.getPriority()));
     }
-
-    // R.id.* n'est plus constant : on utilise des if, pas des switch.
     private int statusFromChip(int chipId) {
         if (chipId == R.id.chipStatusTodo) {
             return Task.STATUS_TODO;

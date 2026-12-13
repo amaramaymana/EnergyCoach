@@ -21,7 +21,6 @@ import com.example.energycoach.utils.TaskLabels;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Vérifie périodiquement s'il faut envoyer un rappel. Ne fait rien si personne n'est connecté. */
 public class ReminderWorker extends Worker {
 
     public static final String KEY_FORCE = "force";
@@ -69,7 +68,6 @@ public class ReminderWorker extends Worker {
                 checkPlanning(context, db, prefs, userId, now);
             }
         } catch (Exception e) {
-            // Jamais de plantage : la prochaine vérification aura lieu dans ~15 min
             Log.e(TAG, "Erreur pendant la vérification des rappels", e);
         }
         return Result.success();
@@ -78,7 +76,6 @@ public class ReminderWorker extends Worker {
     private void checkTaskReminders(Context context, AppDatabase db, NotificationPrefs prefs,
                                     long userId, long now) {
         List<ScheduleWithTask> items = new ArrayList<>();
-        // Aujourd'hui et demain : couvre le passage de minuit
         items.addAll(db.scheduleDao().findForDay(userId, DateHelper.startOfDay(now)));
         items.addAll(db.scheduleDao().findForDay(userId, DateHelper.startOfNextDay(now)));
 
@@ -154,7 +151,6 @@ public class ReminderWorker extends Worker {
         }
         long today = DateHelper.startOfDay(now);
 
-        // Créneaux acceptés restant à faire aujourd'hui
         int remaining = 0;
         long firstStart = Long.MAX_VALUE;
         for (ScheduleWithTask item : db.scheduleDao().findForDay(userId, today)) {
@@ -176,8 +172,6 @@ public class ReminderWorker extends Worker {
                 prefs.markSent(planKey, now);
             }
         }
-
-        // Propositions en attente de décision
         int proposals = 0;
         for (Recommendation recommendation : db.recommendationDao().findPending(userId)) {
             if (recommendation.getSuggestedEnd() > now) {

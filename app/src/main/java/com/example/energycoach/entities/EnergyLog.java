@@ -17,20 +17,13 @@ public class EnergyLog {
     private long id;
 
     private long userId;
-
-    /** Date et heure de saisie, en millisecondes. */
     private long dateTime;
-
-    /** Énergie de 1 à 5. */
     private int energyLevel;
 
-    /** Fatigue de 1 à 5. */
     private int fatigueLevel;
 
-    /** Sommeil en heures (ex. 7.5). */
     private double sleepDuration;
 
-    /** Qualité du sommeil de 1 à 5. */
     private int sleepQuality;
 
     public long getId() { return id; }

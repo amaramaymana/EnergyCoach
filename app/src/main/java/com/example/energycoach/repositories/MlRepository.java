@@ -14,8 +14,6 @@ public class MlRepository extends BaseRepository {
     public MlRepository(Application application) {
         super(application);
     }
-
-    /** Lit l'historique puis interroge le serveur (hors du thread principal). */
     public void estimate(long userId, long targetTime, RepositoryCallback<MlResult> callback) {
         runAsync(() -> {
             try {

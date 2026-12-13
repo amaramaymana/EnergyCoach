@@ -25,7 +25,6 @@ public class MlViewModel extends AndroidViewModel {
         userId = new SessionManager(application).getUserId();
     }
 
-    /** Dernière estimation (null avant la première demande). */
     public LiveData<MlResult> getResult() {
         return result;
     }

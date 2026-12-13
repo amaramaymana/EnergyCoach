@@ -31,7 +31,6 @@ public interface RecommendationDao {
     @Query("SELECT * FROM recommendations WHERE id = :id LIMIT 1")
     Recommendation findById(long id);
 
-    /** Propositions en attente dont la tâche est encore à faire ou en cours. */
     @Transaction
     @Query("SELECT * FROM recommendations WHERE accepted = 0 "
             + "AND taskId IN (SELECT id FROM tasks WHERE userId = :userId AND status IN (0, 1)) "

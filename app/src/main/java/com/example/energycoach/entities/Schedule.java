@@ -22,7 +22,6 @@ public class Schedule {
 
     private long taskId;
 
-    /** Jour du créneau : millisecondes à minuit. */
     private long date;
 
     private long startTime;

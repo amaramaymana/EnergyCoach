@@ -5,7 +5,6 @@ import android.content.SharedPreferences;
 
 import java.util.Map;
 
-/** Préférences de notification et mémoire des notifications déjà envoyées. */
 public class NotificationPrefs {
 
     private static final String PREFS = "energycoach_notifications";
@@ -78,7 +77,6 @@ public class NotificationPrefs {
         prefs.edit().putBoolean(KEY_ASKED, true).apply();
     }
 
-    // ----- Mémoire anti-doublon -----
 
     public boolean wasSent(String key) {
         return sentPrefs.contains(key);
@@ -88,7 +86,6 @@ public class NotificationPrefs {
         sentPrefs.edit().putLong(key, now).apply();
     }
 
-    /** Oublie les notifications envoyées il y a plus de 3 jours. */
     public void pruneSent(long now) {
         SharedPreferences.Editor editor = sentPrefs.edit();
         boolean changed = false;
@@ -103,8 +100,6 @@ public class NotificationPrefs {
             editor.apply();
         }
     }
-
-    /** Utilisé par « Vérifier maintenant » pour pouvoir retester. */
     public void clearSent() {
         sentPrefs.edit().clear().apply();
     }

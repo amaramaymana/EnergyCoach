@@ -39,15 +39,12 @@ import java.util.List;
 
 public class StatisticsFragment extends Fragment {
 
-    /** Entier simple : 3.0 devient « 3 ». */
     private static final ValueFormatter INT_FORMATTER = new ValueFormatter() {
         @Override
         public String getFormattedValue(float value) {
             return String.valueOf(Math.round(value));
         }
     };
-
-    /** Comme INT_FORMATTER, mais n'affiche rien pour 0 (au-dessus des barres vides). */
     private static final ValueFormatter COUNT_ABOVE_BAR = new ValueFormatter() {
         @Override
         public String getFormattedValue(float value) {
@@ -89,8 +86,6 @@ public class StatisticsFragment extends Fragment {
 
         viewModel.getResult().observe(getViewLifecycleOwner(), this::showResult);
     }
-
-    // ----- Style commun des graphiques -----
 
     private void styleCharts() {
         Context context = requireContext();

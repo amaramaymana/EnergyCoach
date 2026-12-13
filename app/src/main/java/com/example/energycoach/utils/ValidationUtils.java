@@ -15,7 +15,6 @@ public final class ValidationUtils {
         return name != null && name.trim().length() >= 2;
     }
 
-    /** Au moins 8 caractères, avec au moins une lettre et un chiffre. */
     public static boolean isStrongPassword(String password) {
         if (password == null || password.length() < 8) {
             return false;

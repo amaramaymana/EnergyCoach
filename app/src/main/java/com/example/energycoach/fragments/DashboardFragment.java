@@ -80,8 +80,6 @@ public class DashboardFragment extends Fragment {
                 NavHostFragment.findNavController(DashboardFragment.this)
                         .navigate(R.id.action_dashboard_to_recommendations));
     }
-
-    /** Prochaine proposition en attente qui n'est pas déjà terminée dans le temps. */
     private void showNextTask(List<RecommendationWithTask> proposals) {
         if (binding == null) {
             return;
@@ -89,7 +87,6 @@ public class DashboardFragment extends Fragment {
         long now = System.currentTimeMillis();
         RecommendationWithTask next = null;
         if (proposals != null) {
-            // La liste est triée par heure de début croissante
             for (RecommendationWithTask item : proposals) {
                 if (item.task != null && item.recommendation.getSuggestedEnd() >= now) {
                     next = item;
@@ -107,8 +104,6 @@ public class DashboardFragment extends Fragment {
                         next.recommendation.getSuggestedEnd()),
                 next.recommendation.getExplanation()));
     }
-
-    /** Créneaux acceptés pour aujourd'hui. */
     private void showSchedule(List<ScheduleWithTask> items) {
         if (binding == null) {
             return;
@@ -134,8 +129,6 @@ public class DashboardFragment extends Fragment {
     private String clock(long millis) {
         return new SimpleDateFormat("HH'h'mm", Locale.FRENCH).format(new Date(millis));
     }
-
-    /** Affiche la dernière saisie du journal, ou « -- » s'il n'y en a aucune. */
     private void showLatestLog(EnergyLog log) {
         if (binding == null) {
             return;

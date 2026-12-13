@@ -34,7 +34,6 @@ public interface TaskDao {
             + "ORDER BY deadline = 0, deadline ASC, priority DESC")
     LiveData<List<Task>> observeAll(long userId);
 
-    /** status = -1 : tous. priority = 0 : toutes. query = "" : pas de recherche. */
     @Query("SELECT * FROM tasks WHERE userId = :userId "
             + "AND (:status = -1 OR status = :status) "
             + "AND (:priority = 0 OR priority = :priority) "

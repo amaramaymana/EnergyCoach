@@ -56,7 +56,6 @@ public class AddEditTaskFragment extends Fragment {
         final boolean editMode = taskId != -1L;
 
         if (savedInstanceState != null) {
-            // Rotation : les champs texte et les puces se restaurent seuls
             deadline = savedInstanceState.getLong(STATE_DEADLINE, 0L);
             preferredMinutes = savedInstanceState.getInt(STATE_PREFERRED, Task.NO_PREFERRED_TIME);
             populated = true;
@@ -262,8 +261,6 @@ public class AddEditTaskFragment extends Fragment {
         closing = true;
         NavHostFragment.findNavController(this).popBackStack();
     }
-
-    // ----- Correspondance puces / valeurs (if, car R.id.* n'est pas constant) -----
 
     private int selectedDifficulty() {
         int id = binding.chipGroupDifficulty.getCheckedChipId();

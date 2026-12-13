@@ -28,7 +28,6 @@ public class RecommendationViewModel extends AndroidViewModel {
     private final LiveData<List<ScheduleWithTask>> todaySchedule;
     private final MutableLiveData<Integer> message = new MutableLiveData<>();
 
-    /** Évite les doubles appuis pendant qu'une action est en cours. */
     private boolean busy = false;
 
     public RecommendationViewModel(@NonNull Application application) {
@@ -39,18 +38,14 @@ public class RecommendationViewModel extends AndroidViewModel {
         todaySchedule = new ScheduleRepository(application)
                 .observeForDay(userId, DateHelper.startOfDay(System.currentTimeMillis()));
     }
-
-    /** Propositions en attente, dans l'ordre chronologique. */
     public LiveData<List<RecommendationWithTask>> getProposals() {
         return proposals;
     }
 
-    /** Créneaux acceptés pour aujourd'hui (Dashboard). */
     public LiveData<List<ScheduleWithTask>> getTodaySchedule() {
         return todaySchedule;
     }
 
-    /** Identifiant d'un texte (string) à afficher, ou null. */
     public LiveData<Integer> getMessage() {
         return message;
     }

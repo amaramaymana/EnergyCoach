@@ -35,7 +35,6 @@ public class EnergyLogRepository extends BaseRepository {
         return energyLogDao.observeAverageSleep(userId, start, end);
     }
 
-    /** Retourne la saisie, ou null si elle n'existe pas. */
     public void findById(long id, RepositoryCallback<EnergyLog> callback) {
         runAsync(() -> {
             try {

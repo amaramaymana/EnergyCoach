@@ -113,7 +113,6 @@ public class TaskAdapter extends ListAdapter<Task, TaskAdapter.TaskViewHolder> {
 
             binding.textStatus.setText(TaskLabels.status(context, task.getStatus()));
 
-            // Listener de clic (et non de changement) : le recyclage ne déclenche rien
             binding.checkDone.setOnClickListener(null);
             binding.checkDone.setChecked(done);
             binding.checkDone.setOnClickListener(v ->

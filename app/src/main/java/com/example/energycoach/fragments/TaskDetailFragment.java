@@ -72,7 +72,6 @@ public class TaskDetailFragment extends Fragment {
 
     private void showTask(Task task) {
         if (task == null) {
-            // Tâche supprimée (ici ou ailleurs) ou introuvable : on quitte l'écran
             if (!deleting && !closing) {
                 Toast.makeText(requireContext(), R.string.msg_task_not_found,
                         Toast.LENGTH_SHORT).show();
@@ -116,7 +115,6 @@ public class TaskDetailFragment extends Fragment {
             return;
         }
         Context context = requireContext();
-        // L'ordre correspond aux valeurs 0 à 3 de Task.STATUS_*
         String[] labels = {
                 TaskLabels.status(context, Task.STATUS_TODO),
                 TaskLabels.status(context, Task.STATUS_IN_PROGRESS),

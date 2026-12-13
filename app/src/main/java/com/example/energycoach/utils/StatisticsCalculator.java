@@ -10,13 +10,10 @@ import java.util.Date;
 import java.util.List;
 import java.util.Locale;
 
-/** Calcule les statistiques à partir des saisies et des tâches. Aucune dépendance Android. */
 public final class StatisticsCalculator {
 
     public enum Period {
-        /** 7 derniers jours, un point par jour. */
         DAYS,
-        /** 4 dernières périodes de 7 jours, un point par période. */
         WEEKS
     }
 
@@ -117,7 +114,6 @@ public final class StatisticsCalculator {
                 averageSleep, sleepSamples, logCount, totalCompleted);
     }
 
-    /** Index de la période contenant la date, ou -1 si elle est hors de l'intervalle. */
     private static int bucketOf(long time, long[] starts, long[] ends) {
         for (int i = 0; i < starts.length; i++) {
             if (time >= starts[i] && time < ends[i]) {

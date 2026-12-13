@@ -2,7 +2,6 @@ package com.example.energycoach.planning;
 
 import com.example.energycoach.entities.Task;
 
-/** Une tâche que le planning n'a pas pu ou pas voulu placer, avec la raison. */
 public class UnplacedTask {
 
     public enum Reason {

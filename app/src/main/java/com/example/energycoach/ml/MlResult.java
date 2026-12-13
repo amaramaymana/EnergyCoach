@@ -1,6 +1,5 @@
 package com.example.energycoach.ml;
 
-/** Résultat d'une demande d'estimation. */
 public class MlResult {
 
     public enum Status {
@@ -55,7 +54,6 @@ public class MlResult {
         return estimate;
     }
 
-    /** Écart moyen constaté, NaN s'il est inconnu. */
     public double getMae() {
         return mae;
     }

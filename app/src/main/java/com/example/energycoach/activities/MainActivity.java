@@ -31,7 +31,6 @@ import java.util.Set;
 
 public class MainActivity extends AppCompatActivity {
 
-    /** Écran (R.id.…) à ouvrir quand l'activité est lancée depuis une notification. */
     public static final String EXTRA_DESTINATION = "extra_destination";
 
     private ActivityMainBinding binding;
@@ -41,14 +40,11 @@ public class MainActivity extends AppCompatActivity {
     private final ActivityResultLauncher<String> notificationPermissionLauncher =
             registerForActivityResult(new ActivityResultContracts.RequestPermission(),
                     granted -> {
-                        // Rien à faire : l'état est relu à chaque envoi
                     });
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-
-        // Protection : pas de session, pas d'accès à l'application
         if (!new SessionManager(this).isLoggedIn()) {
             Intent intent = new Intent(this, LoginActivity.class);
             intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
@@ -94,7 +90,6 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
-    /** Ouvre l'écran demandé par une notification, s'il y en a un. */
     private void openDestinationFromIntent() {
         final int destination = getIntent().getIntExtra(EXTRA_DESTINATION, 0);
         if (destination == 0) {
@@ -104,12 +99,11 @@ public class MainActivity extends AppCompatActivity {
             try {
                 navController.navigate(destination);
             } catch (IllegalArgumentException ignored) {
-                // Destination inconnue : on reste sur l'accueil
+
             }
         });
     }
 
-    /** Android 13+ : explique puis demande la permission, une seule fois. */
     private void askNotificationPermissionOnce() {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
             return;

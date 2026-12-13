@@ -32,7 +32,6 @@ public class StatisticsViewModel extends AndroidViewModel {
         logs = new EnergyLogRepository(application).observeAll(userId);
         tasks = new TaskRepository(application).observeAll(userId);
 
-        // Recalcule dès qu'une des trois sources change
         result.addSource(logs, value -> recompute());
         result.addSource(tasks, value -> recompute());
         result.addSource(period, value -> recompute());

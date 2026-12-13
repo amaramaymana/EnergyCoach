@@ -29,8 +29,6 @@ public final class NotificationHelper {
 
     private NotificationHelper() {
     }
-
-    /** Crée les canaux (sans effet s'ils existent déjà). Android 8.0+ seulement. */
     public static void createChannels(Context context) {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) {
             return;
@@ -63,7 +61,6 @@ public final class NotificationHelper {
         return channel;
     }
 
-    /** Vrai si l'application a le droit d'afficher des notifications. */
     public static boolean canNotify(Context context) {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
                 && ContextCompat.checkSelfPermission(context,
@@ -72,13 +69,6 @@ public final class NotificationHelper {
         }
         return NotificationManagerCompat.from(context).areNotificationsEnabled();
     }
-
-    /**
-     * Affiche une notification.
-     *
-     * @param navDestination identifiant (R.id.…) de l'écran à ouvrir au toucher, 0 = accueil
-     * @return false si les notifications ne sont pas autorisées (rien n'est envoyé)
-     */
     @SuppressLint("MissingPermission") // la permission est vérifiée par canNotify
     public static boolean show(Context context, String channelId, int notificationId,
                                String title, String text, int navDestination) {

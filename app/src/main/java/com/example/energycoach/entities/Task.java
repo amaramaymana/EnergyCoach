@@ -41,22 +41,15 @@ public class Task {
     @NonNull
     private String description = "";
 
-    /** Durée estimée en minutes. */
     private int duration;
 
     private int difficulty = DIFFICULTY_MEDIUM;
 
     private int priority = PRIORITY_MEDIUM;
-
-    /** Date limite en millisecondes, 0 = aucune. */
     private long deadline;
-
-    /** Heure souhaitée en minutes depuis minuit (540 = 09h00), -1 = aucune. */
     private int preferredStartMinutes = NO_PREFERRED_TIME;
 
     private int status = STATUS_TODO;
-
-    /** Date de réalisation en millisecondes, 0 = non terminée. */
     private long completedAt;
 
     public long getId() { return id; }

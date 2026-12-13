@@ -44,7 +44,6 @@ public class SplashActivity extends AppCompatActivity {
         handler.postDelayed(routeUser, SPLASH_DELAY_MS);
     }
 
-    /** Envoie vers l'application si une session valide existe, sinon vers la connexion. */
     private void routeUser() {
         final SessionManager session = new SessionManager(this);
         if (!session.isLoggedIn()) {
@@ -56,7 +55,7 @@ public class SplashActivity extends AppCompatActivity {
                     @Override
                     public void onSuccess(User user) {
                         if (user == null) {
-                            session.clear(); // compte disparu : session invalide
+                            session.clear();
                             goTo(LoginActivity.class);
                         } else {
                             goTo(MainActivity.class);

@@ -90,7 +90,6 @@ public class AddEditEnergyLogFragment extends Fragment {
                         return;
                     }
                     editingLog = log;
-                    // Après une rotation, les curseurs se restaurent seuls
                     if (!restored) {
                         populateForm(log);
                     }
@@ -127,7 +126,6 @@ public class AddEditEnergyLogFragment extends Fragment {
         binding.sliderEnergy.setValue(clamp(log.getEnergyLevel(), 1f, 5f));
         binding.sliderFatigue.setValue(clamp(log.getFatigueLevel(), 1f, 5f));
         binding.sliderQuality.setValue(clamp(log.getSleepQuality(), 1f, 5f));
-        // Arrondi au demi-heure : le curseur n'accepte que des multiples de 0,5
         float sleep = Math.round(log.getSleepDuration() * 2) / 2f;
         binding.sliderSleep.setValue(clamp(sleep, 0f, 14f));
         updateDateTimeText();
@@ -168,7 +166,6 @@ public class AddEditEnergyLogFragment extends Fragment {
             if (selection == null || binding == null) {
                 return;
             }
-            // Le sélecteur renvoie minuit UTC : on récupère jour, mois, année
             Calendar utc = Calendar.getInstance(TimeZone.getTimeZone("UTC"));
             utc.setTimeInMillis(selection);
             Calendar local = Calendar.getInstance();

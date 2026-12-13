@@ -14,10 +14,7 @@ import androidx.fragment.app.Fragment;
 
 import com.example.energycoach.R;
 
-/**
- * Écran provisoire réutilisable. Chaque fragment fils fournit son titre et sa description.
- * Il sera remplacé par le vrai écran dans la phase correspondante.
- */
+
 public abstract class PlaceholderFragment extends Fragment {
 
     @StringRes
@@ -26,7 +23,6 @@ public abstract class PlaceholderFragment extends Fragment {
     @StringRes
     protected abstract int getSubtitleRes();
 
-    /** Texte du bouton d'action optionnel (0 = pas de bouton). */
     @StringRes
     protected int getActionTextRes() {
         return 0;

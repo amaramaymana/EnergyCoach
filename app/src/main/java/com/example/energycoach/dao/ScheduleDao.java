@@ -40,7 +40,6 @@ public interface ScheduleDao {
             + "ORDER BY startTime ASC")
     List<ScheduleWithTask> findForDay(long userId, long date);
 
-    /** Créneaux non annulés qui chevauchent [start, end[. Deux créneaux qui se touchent ne se chevauchent pas. */
     @Query("SELECT * FROM schedules WHERE status != 2 "
             + "AND startTime < :end AND endTime > :start "
             + "AND taskId IN (SELECT id FROM tasks WHERE userId = :userId)")

@@ -20,7 +20,6 @@ public class User {
     @NonNull
     private String passwordHash = "";
 
-    /** Date de création du compte, en millisecondes. */
     private long createdAt;
 
     public long getId() {

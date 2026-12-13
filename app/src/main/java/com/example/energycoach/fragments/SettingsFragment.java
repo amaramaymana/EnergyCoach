@@ -38,7 +38,6 @@ public class SettingsFragment extends Fragment {
                     return;
                 }
                 refreshPermissionStatus();
-                // Refus définitif : Android n'affiche plus la fenêtre, on envoie vers les réglages
                 if (!granted && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
                         && !shouldShowRequestPermissionRationale(
                         Manifest.permission.POST_NOTIFICATIONS)) {
@@ -62,8 +61,6 @@ public class SettingsFragment extends Fragment {
         super.onViewCreated(view, savedInstanceState);
 
         prefs = new NotificationPrefs(requireContext());
-
-        // Valeurs initiales d'abord, écouteurs ensuite (sinon ils se déclenchent tout de suite)
         binding.switchTasks.setChecked(prefs.isTaskRemindersEnabled());
         binding.switchDeadlines.setChecked(prefs.isDeadlineAlertsEnabled());
         binding.switchEnergy.setChecked(prefs.isEnergyReminderEnabled());
@@ -110,7 +107,6 @@ public class SettingsFragment extends Fragment {
     @Override
     public void onResume() {
         super.onResume();
-        // L'utilisateur revient peut-être des réglages système
         if (binding != null) {
             refreshPermissionStatus();
         }

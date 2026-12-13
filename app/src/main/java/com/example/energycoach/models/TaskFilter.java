@@ -1,6 +1,5 @@
 package com.example.energycoach.models;
 
-/** Filtres de la liste des tâches (objet immuable). */
 public class TaskFilter {
 
     public static final int ALL_STATUSES = -1;
