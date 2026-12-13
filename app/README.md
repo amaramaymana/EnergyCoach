@@ -11,11 +11,6 @@
 - Maymana Amara
 - Nouha Saidi
 
-**Type de projet :** Projet universitaire — Développement Mobile  
-**Année universitaire :** 2026–2027  
-**Établissement :** Université de Sfax  
-**Faculté :** Faculté des Sciences de Sfax
-
 ---
 
 <p align="center">
